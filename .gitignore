@@ -1,0 +1,20 @@
+# --- Configurações do Claude ---
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+.claudeignore
+
+# --- Arquivos de teste ---
+testes-front/
+
+# --- Sistema e editores ---
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+
+# --- Pacotes gerados ---
+Redes II/Projeto Final/pacote_redes2.zip
+Redes II/Projeto Final/scripts_completar/
+Redes II/Projeto Final/Projeto Final Redes II documento completo*.pdf
